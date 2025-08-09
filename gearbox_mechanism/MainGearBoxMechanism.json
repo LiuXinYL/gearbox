@@ -1,0 +1,1 @@
+{"BasicPar": {"gear_input_axis": 20, "gear_middle_axis_max": 79, "gear_middle_axis_min": 17, "gear_output_axis": 83, "wavelet_pack": "db4", "wave_level": 3, "ceemdan_thr": 500, "svd_head": 100, "mesh_freq_auto": 5, "turn_freq_auto": 2}, "ChoosePar": {}}

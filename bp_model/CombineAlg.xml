@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<Algorithms>
+	<dll/>
+	<inputData/>
+	<algorithmOutputs>
+		<algorithmOutputs argId="0" name="诊断结果" osacbmDataType="int"/>
+	</algorithmOutputs>
+	<inputInts/>
+	<inputReals/>
+	<inputChars/>
+	<inputReals/>
+	<inputModels>
+		<inputModels argId="0" name="模型文件0" desc="" bVariable="0" value="MainBPDiagDll_net.json"/>
+	</inputModels>
+</Algorithms>
